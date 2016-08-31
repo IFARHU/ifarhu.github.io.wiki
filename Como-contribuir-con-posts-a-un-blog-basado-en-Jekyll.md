@@ -1,14 +1,12 @@
 Este tutorial asume que hayas [instalado correctamente jekyll ](https://ifarhu.github.io/2016/07/primeros-pasos-jekyll/)en tu ambiente correspondiente y adicionalmente tengas clonado el repositorio de [IFARHU - DTI Blog](https://github.com/IFARHU/ifarhu.github.io)
 
 ### Pasos para contribuir utilizando git y tu editor de texto de preferencia
-
-1\. Crear un nuevo branch en el proyecto con algún nombre simbólico para la creación del nuevo archivo y cualquier modificación adicional que se requiera.
+Crear un nuevo branch en el proyecto con algún nombre simbólico para la creación del nuevo archivo y cualquier modificación adicional que se requiera.
 
 ~~~
  git checkout -b IB_Creacion_Nuevo_Blog_Post_Tutorial
 ~~~
-
-2\. Crear el `archivo.md`, en la ubicación deseada, el destino del archivo dependerá de que categoria quiera usar:
+Crear el `archivo.md`, en la ubicación deseada, el destino del archivo dependerá de que categoria quiera usar:
 
 ~~~
 ../ifarhu.github.io/_posts/Tutoriales/..
@@ -19,14 +17,12 @@ o bien otra ubicación dependiendo de la categoria que se escogió.
 ~~~
 ../ifarhu.github.io/_posts/Tecnologia/..
 ~~~
-
-3\. Escoger el nombre del archivo según el formato que se muestra abajo.
+Escoger el nombre del archivo según el formato que se muestra abajo.
 
 ~~~
 ../ifarhu.github.io/_posts/Tutoriales/yyyy-mm-dd-titulo.md
 ~~~
-
-4\. Incluir el Jekyll front matter particular del post.
+Incluir el Jekyll front matter particular del post.
 
 ~~~
 layout: post
@@ -47,29 +43,24 @@ username:
 ~~~
 
 - Es importante seguir el formato, ya que esto es la sintaxis particular de archivos yaml.
+Verificar que su post sea visible en el [index ](https://ifarhu.github.io/index).
+Al culminar, asegurarse que apareció correctamente el post creado en el index del sitio.
 
-5\. Verificar que su post sea visible en el [index ](https://ifarhu.github.io/index).
-
-6\. Al culminar, asegurarse que apareció correctamente el post creado en el index del sitio.
-
-- ** Tip: ** Es siempre recomendable hacer proof-reading o revisión de redacción y otros errores de tecleo.
+- **Tip:** Es siempre recomendable hacer proof-reading o revisión de redacción y otros errores de tecleo.
 
 ### Culminando los cambios efectuados con git
-
-7\. Al Culminar todos los cambios necesarios, verifíquelos con `git status` en su terminal de **git bash**.
-
-8\. debe apreciarse cambios no rastreados en su terminal de git.
+Al Culminar todos los cambios necesarios, verifíquelos con `git status` en su terminal de **git bash**.
+debe apreciarse cambios no rastreados en su terminal de git.
 
 ~~~
 _posts/Tutoriales/2016-08-31-contribuir-ifarhu-blog.md
 ~~~
+Adicione los cambios a su repositorio local con `git add _posts/Tutoriales/2016-08-31-contribuir-ifarhu-blog.md` o cualquier otro archivo que recuerda de ser agregado.
 
-9\. Adicione los cambios a su repositorio local con `git add _posts/Tutoriales/2016-08-31-contribuir-ifarhu-blog.md` o cualquier otro archivo que recuerda de ser agregado.
+Efectue el commit con `git commit -m "IB - Creacion de post nuevo, tutorial de subir nuevos posts de jekyll"`
 
-10\. Efectue el commit con `git commit -m "IB - Creacion de post nuevo, tutorial de subir nuevos posts de jekyll"`
+Publique sus cambios al respositorio remoto: `git push -u origin IB_Creacion_Nuevo_Blog_Post_Tutorial` o el nombre del branch respectivo.
 
-11\. Publique sus cambios al respositorio remoto: `git push -u origin IB_Creacion_Nuevo_Blog_Post_Tutorial` o el nombre del branch respectivo.
+Luego  dirígase al repositorio de [IFARHU - DTI Blog](https://github.com/IFARHU/ifarhu.github.io)
 
-12\. Luego  dirígase al repositorio de [IFARHU - DTI Blog](https://github.com/IFARHU/ifarhu.github.io)
-
-13\. Crea un nuevo Pull Request
+Crea un nuevo Pull Request
