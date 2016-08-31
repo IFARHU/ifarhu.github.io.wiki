@@ -49,8 +49,8 @@ Al culminar, asegurarse que apareció correctamente el post creado en el index d
 - **Tip:** Es siempre recomendable hacer proof-reading o revisión de redacción y otros errores de tecleo.
 
 ### Culminando los cambios efectuados con git
-Al Culminar todos los cambios necesarios, verifíquelos con `git status` en su terminal de **git bash**.
-debe apreciarse cambios no rastreados en su terminal de git.
+Al Culminar todos los cambios necesarios, verifíquelos con `git status` en su terminal de **git bash**
+ debe apreciarse cambios no rastreados en su terminal de git.
 
 ~~~
 _posts/Tutoriales/2016-08-31-contribuir-ifarhu-blog.md
