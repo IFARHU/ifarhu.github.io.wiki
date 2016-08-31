@@ -20,7 +20,7 @@ o bien otra ubicación dependiendo de la categoria que se escogió.
 ~/_posts/Tecnologia/..
 ~~~
 
-3\. Escoger el nombre del archivo según el formato que se muestre abajo.
+3\. Escoger el nombre del archivo según el formato que se muestra abajo.
 
 ~~~
 ~/_posts/Tutoriales/yyyy-mm-dd-titulo.md
@@ -52,11 +52,11 @@ username:
 
 6\. Al culminar, asegurarse que apareció correctamente el post creado en el index del sitio.
 
-- Revision de cambios.
+- ** Tip: ** Es siempre recomendable hacer proof-reading o revisión de redacción y otros errores de tecleo.
 
 ### Culminando los cambios efectuados con git
 
-7\. Al Culimar todos los cambios necesarios, verifíquelos con `git status` en su terminal de **git bash**.
+7\. Al Culminar todos los cambios necesarios, verifíquelos con `git status` en su terminal de **git bash**.
 
 8\. debe apreciarse cambios no rastreados en su terminal de git.
 
