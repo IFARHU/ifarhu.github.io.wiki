@@ -11,19 +11,19 @@ Este tutorial asume que hayas [instalado correctamente jekyll ](https://ifarhu.g
 2\. Crear el `archivo.md`, en la ubicación deseada, el destino del archivo dependerá de que categoria quiera usar:
 
 ~~~
-~/_posts/Tutoriales/..
+../ifarhu.github.io/_posts/Tutoriales/..
 ~~~
 
 o bien otra ubicación dependiendo de la categoria que se escogió.
 
 ~~~
-~/_posts/Tecnologia/..
+../ifarhu.github.io/_posts/Tecnologia/..
 ~~~
 
 3\. Escoger el nombre del archivo según el formato que se muestra abajo.
 
 ~~~
-~/_posts/Tutoriales/yyyy-mm-dd-titulo.md
+../ifarhu.github.io/_posts/Tutoriales/yyyy-mm-dd-titulo.md
 ~~~
 
 4\. Incluir el Jekyll front matter particular del post.
