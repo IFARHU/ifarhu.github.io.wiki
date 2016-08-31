@@ -1,4 +1,4 @@
-Este tutorial asume que hayas [instalado correctamente jekyll ]({{site.url}}/posts/2016-07-22-primeros-pasos-jekyll.md)en tu ambiente correspondiente y adicionalmente tengas clonado el repositorio de [IFARHU - DTI Blog](https://github.com/IFARHU/ifarhu.github.io)
+Este tutorial asume que hayas [instalado correctamente jekyll ](https://ifarhu.github.io/2016/07/primeros-pasos-jekyll/)en tu ambiente correspondiente y adicionalmente tengas clonado el repositorio de [IFARHU - DTI Blog](https://github.com/IFARHU/ifarhu.github.io)
 
 ### Pasos para contribuir utilizando git y tu editor de texto de preferencia
 
@@ -48,7 +48,7 @@ username:
 
 - Es importante seguir el formato, ya que esto es la sintaxis particular de archivos yaml.
 
-5\. Verificar que su post sea visible en el [index ]({{site.url}}/index).
+5\. Verificar que su post sea visible en el [index ](https://ifarhu.github.io/index).
 
 6\. Al culminar, asegurarse que apareció correctamente el post creado en el index del sitio.
 
