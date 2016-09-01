@@ -17,6 +17,7 @@ Los temas pueden incluir:
 ## Temas de propuesta
 - Implementación de Jenkins para entornos de Visual Studio .Net
 - Proyectos I+D+I
+- Participación en seminarios y capacitaciónes
 
 ### Autores
 - Angelo Marucci
