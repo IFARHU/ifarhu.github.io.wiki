@@ -1,7 +1,7 @@
 Este espacio está asignado para la elaboración de propuestas de las ideas, para el Blog de la DTI - IFARHU
 Los temas pueden incluir:
 - Cualquier tema innovador de la tecnología, aplicado a problemáticas presentes en el IFARHU.
-- La reseña, feedback e opiniones de tecnologías y herramientas nuevas. 
+- La reseña, feedback y opiniones de tecnologías y herramientas nuevas. 
 - Innovaciones o proyectos que se están realizando.
 - Noticias en general
 
