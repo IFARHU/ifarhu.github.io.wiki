@@ -15,6 +15,7 @@ Los temas pueden incluir:
 - Preámbulo de novedades tecnológicas que desea implementar la DTI.
 
 ## Temas de propuesta
+- IFARHU at a glance: hablar de todos los proyectos que estan surgiendo en la DTI y conocer donde se está concentrando el esfuerzo de desarrollo del departamento.
 - Implementación de Jenkins para entornos de Visual Studio .Net
 - Proyectos I+D+I
 - Participación en seminarios y capacitaciónes
