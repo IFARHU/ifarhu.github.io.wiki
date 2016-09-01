@@ -1,4 +1,4 @@
-# Ideas para publicaciones de posts para IFARHU - DTI - Blog
+# Propuestas para posts del blog DTI - IFARHU
 Este espacio esta asignado para la elaboración de propuestas de las ideas, para el Blog de la DTI - IFARHU
 Los temas pueden incluir:
 - Cualquier tema innovador de la tecnología, aplicado a problemáticas presentes en el IFARHU.
