@@ -4,6 +4,7 @@ Los temas pueden incluir:
 - La reseña, feedback e opiniones de tecnologías y herramientas nuevas. 
 - Innovaciones o proyectos que se están realizando.
 - Noticias en general
+
 ## Temas desarrollados por DTI y Publicados hasta ahora.
 
 ### Tutoriales
