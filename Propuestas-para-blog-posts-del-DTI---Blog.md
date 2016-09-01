@@ -4,11 +4,14 @@ Los temas pueden incluir:
 - Cualquier tema innovador de la tecnología, aplicado a problemáticas presentes en el IFARHU.
 - La reseña, feedback e opiniones de tecnologías y herramientas nuevas. 
 - Innovaciones o proyectos que se están realizando.
-## DTI Publicados hasta ahora.
+## Temas desarrollados por DTI y Publicados hasta ahora.
 
 ### Tutoriales
-- Tutorial Levantar un servicio jenkins para la creación de un blog.
+- Tutorial Levantar un servicio Jenkins para la creación de un blog.
 - Tutorial de implementación de ambientes de desarrollo
+
+### News
+- Preámbulo de novedades tecnológicas que desea implementar la DTI.
 
 ### Temas de propuesta
 - Implementación de Jenkins para entornos de Visual Studio .Net
