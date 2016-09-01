@@ -14,7 +14,7 @@ Los temas pueden incluir:
 ### News
 - Preámbulo de novedades tecnológicas que desea implementar la DTI.
 
-### Temas de propuesta
+## Temas de propuesta
 - Implementación de Jenkins para entornos de Visual Studio .Net
 - Proyectos I+D+I
 
