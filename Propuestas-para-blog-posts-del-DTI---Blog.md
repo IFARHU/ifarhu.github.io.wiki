@@ -1,9 +1,9 @@
-# Propuestas para posts del blog DTI - IFARHU
-Este espacio esta asignado para la elaboración de propuestas de las ideas, para el Blog de la DTI - IFARHU
+Este espacio está asignado para la elaboración de propuestas de las ideas, para el Blog de la DTI - IFARHU
 Los temas pueden incluir:
 - Cualquier tema innovador de la tecnología, aplicado a problemáticas presentes en el IFARHU.
 - La reseña, feedback e opiniones de tecnologías y herramientas nuevas. 
 - Innovaciones o proyectos que se están realizando.
+- Noticias en general
 ## Temas desarrollados por DTI y Publicados hasta ahora.
 
 ### Tutoriales
@@ -16,3 +16,7 @@ Los temas pueden incluir:
 ### Temas de propuesta
 - Implementación de Jenkins para entornos de Visual Studio .Net
 - Proyectos I+D+I
+
+### Autores
+- Angelo Marucci
+- Rodney Guillen
