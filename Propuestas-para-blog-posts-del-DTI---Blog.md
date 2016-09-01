@@ -8,7 +8,7 @@ Los temas pueden incluir:
 ## Temas desarrollados por DTI y Publicados hasta ahora.
 
 ### Tutoriales
-- Tutorial Levantar un servicio Jenkins para la creación de un blog.
+- Tutorial para la creación de un blog utilizando Jenkins
 - Tutorial de implementación de ambientes de desarrollo
 
 ### News
