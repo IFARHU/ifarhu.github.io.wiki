@@ -16,6 +16,9 @@ Los temas pueden incluir:
 
 - Preámbulo de novedades tecnológicas que desea implementar la DTI.
 
+### Innovación
+- Conozca los viernes de IDI en el IFARHU
+
 ## Temas de propuesta
 
 - IFARHU at a glance: hablar de todos los proyectos que están surgiendo en la DTI y conocer donde se está concentrando el esfuerzo de desarrollo del departamento.
